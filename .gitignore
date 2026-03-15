@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Build output
+dist/
+frontend/dist/
+dist-ssr/
+frontend/dist-ssr/
+
+# Local env files
+*.local
+.env*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Python
+backend/venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Editor / System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
